@@ -1,5 +1,7 @@
 # Holzbau IFC Schnitt Importer
 
+<img src="docs/bilder/logo.png" alt="Cut-Generator-Logo" width="96">
+
 Eigenständiges Cadwork-Plugin für die schaerholzbau Holzbau-GU-Planung:
 generiert Grundriss- und Gebäudeschnitte aus einer vom Architekten (GU)
 gelieferten IFC-Datei und importiert die Ergebnisse lagerichtig als
